@@ -27,7 +27,7 @@ In silico screening of EGFR inhibitors for anticancer drug discovery using QSAR,
 ![QSAR](QSAR_predicted_vs_actual.png)
 
 ### Top 10 EGFR Inhibitors
-![Top10](Top10_EGFR_inhibitors.png)
+![Top10](Top10_EGFR_inhibitors(1).png)
 
 ## Tools
 Python, RDKit, scikit-learn, AutoDock Vina, Open Babel, GFN2-xTB, Google Colab
