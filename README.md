@@ -18,6 +18,17 @@ In silico screening of EGFR inhibitors for anticancer drug discovery using QSAR,
 - Balanced lead: CHEMBL420624, pIC50 10.00, docking -8.347 kcal/mol, QED 0.708
 - HOMO-LUMO gap: CHEMBL420624 = 2.076 eV, CHEMBL134371 = 1.274 eV
 
+## Figures
+
+### TPSA: Active vs Inactive
+![TPSA](TPSA_active_vs_inactive.png)
+
+### QSAR Model Performance
+![QSAR](QSAR_predicted_vs_actual.png)
+
+### Top 10 EGFR Inhibitors
+![Top10](Top10_EGFR_inhibitors.png)
+
 ## Tools
 Python, RDKit, scikit-learn, AutoDock Vina, Open Babel, GFN2-xTB, Google Colab
 
